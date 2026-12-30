@@ -1,0 +1,1 @@
+# Smart-industrial-risk-detection-emergency-alert
